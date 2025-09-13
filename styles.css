@@ -3,12 +3,16 @@ body {
 }
 
 
+h1 {
+    text-align: center;
+}
+
 input {
     font-size: 20px;
     
 }
 
-label {
+#numberOfDice {
     font-size: 20px; 
     text-align: center;
 }
